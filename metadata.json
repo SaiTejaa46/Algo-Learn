@@ -1,0 +1,8 @@
+{
+  "name": "Remix AlgoLearn",
+  "description": "Interactive algorithm learning studio teaching Merge Sort, Quick Sort, and KMP String Pattern Search through synchronized code execution, step-by-step animations, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
